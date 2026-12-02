@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "41563292": {
-      "title": "Genetic Determinants of Steroid Responsiveness in IgA Nephropathy.",
-      "reported_at": "2026-06-03T23:29:19.170106"
-    },
-    "41905593": {
-      "title": "A randomized controlled non-inferiority trial examined lower dose prednisolone and activated vitamin D in adult minimal change podocytopathy.",
-      "reported_at": "2026-06-03T23:29:19.170106"
-    },
-    "41833637": {
-      "title": "Evidence from multicenter clinical studies and humanized mouse models indicates that glomerular mesangial IgA2 deposition contributes to the pathogenesis of IgA nephropathy.",
-      "reported_at": "2026-06-03T23:29:19.170106"
-    },
-    "41206667": {
-      "title": "Efficacy and safety of finerenone with SGLT2i in IgA nephropathy.",
-      "reported_at": "2026-06-03T23:29:19.170106"
-    },
-    "41217264": {
-      "title": "Effectiveness and safety of finerenone in IgA nephropathy patients.",
-      "reported_at": "2026-06-03T23:29:19.170106"
-    },
     "42246672": {
       "title": "Finerenone in Persons with Chronic Kidney Disease without Diabetes.",
       "reported_at": "2026-06-06T22:57:39.953816"
@@ -595,6 +575,26 @@
     "42148807": {
       "title": "Unmasking erythroid suppression: the hidden culprit in renal anemia pathogenesis.",
       "reported_at": "2026-11-30T03:03:06.549626"
+    },
+    "42767610": {
+      "title": "Automated chemiluminescence immunoassay for the detection of anti-nephrin autoantibodies.",
+      "reported_at": "2026-12-02T17:08:08.115947"
+    },
+    "42628835": {
+      "title": "A multi-center cohort study evaluated hemoglobinuria as a marker of inflammation in IgA nephropathy.",
+      "reported_at": "2026-12-02T17:08:08.115947"
+    },
+    "41990459": {
+      "title": "Estimated glomerular filtration rate slope and kidney outcomes in IgA nephropathy.",
+      "reported_at": "2026-12-02T17:08:08.115947"
+    },
+    "42148809": {
+      "title": "Kidney biopsy during pregnancy: indications, complications, results, and therapeutic impact.",
+      "reported_at": "2026-12-02T17:08:08.115947"
+    },
+    "42932913": {
+      "title": "The endoplasmic reticulum resident molecular chaperone, GRP170, is required to maintain podocyte homeostasis and function.",
+      "reported_at": "2026-12-02T17:08:08.115947"
     }
   }
 }
