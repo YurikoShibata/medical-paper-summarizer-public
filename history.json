@@ -1,25 +1,5 @@
 {
   "reported_pmids": {
-    "42246672": {
-      "title": "Finerenone in Persons with Chronic Kidney Disease without Diabetes.",
-      "reported_at": "2026-06-06T22:57:39.953816"
-    },
-    "42242268": {
-      "title": "Atrasentan in patients with IgA nephropathy (ALIGN): final 2·5-year results from a randomised, double-blind, placebo-controlled, phase 3 trial.",
-      "reported_at": "2026-06-06T22:57:39.953816"
-    },
-    "41641533": {
-      "title": "Sex-Specific Blood Pressure and Brain Microvascular Traits in a Model of Low-Renin Hypertension.",
-      "reported_at": "2026-06-06T22:57:39.953816"
-    },
-    "42243880": {
-      "title": "The impact of cardiovascular risk factors in non-classical Fabry disease.",
-      "reported_at": "2026-06-07T22:56:30.506715"
-    },
-    "41563289": {
-      "title": "Mechanisms of Podocyte Injury Due to Loss of the Nucleoporin NUP93.",
-      "reported_at": "2026-06-07T22:56:30.506715"
-    },
     "42243722": {
       "title": "FMultifunctional magnetic resonance imaging for the assessment of renal pathological alterations in IgA nephropathy.",
       "reported_at": "2026-06-10T23:20:20.968849"
@@ -595,6 +575,14 @@
     "42932913": {
       "title": "The endoplasmic reticulum resident molecular chaperone, GRP170, is required to maintain podocyte homeostasis and function.",
       "reported_at": "2026-12-02T17:08:08.115947"
+    },
+    "43057734": {
+      "title": "What's the T? Endogenous testosterone and healthy age-related glomerular filtration rate decline in cisgender men.",
+      "reported_at": "2026-12-07T02:57:06.479108"
+    },
+    "42430743": {
+      "title": "Targeted Inhibition of Gut Microbial Trimethylamine N -Oxide Production Fosters Regression of CKD Phenotypes.",
+      "reported_at": "2026-12-07T02:57:06.479108"
     }
   }
 }
