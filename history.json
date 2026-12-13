@@ -1,21 +1,5 @@
 {
   "reported_pmids": {
-    "42243722": {
-      "title": "FMultifunctional magnetic resonance imaging for the assessment of renal pathological alterations in IgA nephropathy.",
-      "reported_at": "2026-06-10T23:20:20.968849"
-    },
-    "42243762": {
-      "title": "Analysis of changes in glomerular lesions in children diagnosed with IgA nephropathy following immunosuppressive therapy.",
-      "reported_at": "2026-06-10T23:20:20.968849"
-    },
-    "42277683": {
-      "title": "Empagliflozin versus dapagliflozin for kidney outcomes in stage 3 chronic kidney disease: a propensity score-matched multi-center cohort study.",
-      "reported_at": "2026-06-15T23:30:07.069016"
-    },
-    "42262750": {
-      "title": "Proteinuria Remission Profiles in Obesity-Related Kidney Disease after Bariatric Surgery.",
-      "reported_at": "2026-06-15T23:30:07.069016"
-    },
     "42271288": {
       "title": "Burden and correlates of anemia in IgA nephropathy versus other primary glomerulonephritides.",
       "reported_at": "2026-06-17T23:18:03.046399"
@@ -583,6 +567,14 @@
     "42430743": {
       "title": "Targeted Inhibition of Gut Microbial Trimethylamine N -Oxide Production Fosters Regression of CKD Phenotypes.",
       "reported_at": "2026-12-07T02:57:06.479108"
+    },
+    "43165244": {
+      "title": "Accelerating Translational Research for Orphan Diseases: Alport Syndrome.",
+      "reported_at": "2026-12-13T09:22:22.768773"
+    },
+    "43154497": {
+      "title": "The trial wave in Pediatric Glomerular Diseases - opportunities and challenges of the growing number of pediatric trials.",
+      "reported_at": "2026-12-13T09:22:22.768773"
     }
   }
 }
