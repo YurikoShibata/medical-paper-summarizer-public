@@ -1,17 +1,5 @@
 {
   "reported_pmids": {
-    "42271288": {
-      "title": "Burden and correlates of anemia in IgA nephropathy versus other primary glomerulonephritides.",
-      "reported_at": "2026-06-17T23:18:03.046399"
-    },
-    "42275148": {
-      "title": "Humoral Response to COVID-19 Vaccines and Infection During Sibeprenlimab Treatment of IgA Nephropathy: Data from the ENVISION Trial.",
-      "reported_at": "2026-06-17T23:18:03.046399"
-    },
-    "42283370": {
-      "title": "Sodium Bicarbonate for Critically Ill Adults with Metabolic Acidosis and Shock.",
-      "reported_at": "2026-06-18T23:29:22.185805"
-    },
     "42295857": {
       "title": "Percutaneous Native Kidney Biopsy Complications in Diabetic Patients in the TRIDENT Cohort.",
       "reported_at": "2026-06-20T22:59:41.953916"
@@ -575,6 +563,14 @@
     "43154497": {
       "title": "The trial wave in Pediatric Glomerular Diseases - opportunities and challenges of the growing number of pediatric trials.",
       "reported_at": "2026-12-13T09:22:22.768773"
+    },
+    "43159700": {
+      "title": "Dissecting the Molecular Consequences of Pediatric Steroid-Sensitive Nephrotic Syndrome Genetic Risk Using Context-Matched Multiomics.",
+      "reported_at": "2026-12-16T09:40:26.261158"
+    },
+    "43164506": {
+      "title": "TRIM21 promotes Intracellular IgA1 degradation and may protect against glomerular injury in IgA nephropathy.",
+      "reported_at": "2026-12-16T09:40:26.261158"
     }
   }
 }
