@@ -1,53 +1,5 @@
 {
   "reported_pmids": {
-    "42295857": {
-      "title": "Percutaneous Native Kidney Biopsy Complications in Diabetic Patients in the TRIDENT Cohort.",
-      "reported_at": "2026-06-20T22:59:41.953916"
-    },
-    "42319802": {
-      "title": "Sex disparities in receiving evidence-based medications in patients with CKD.",
-      "reported_at": "2026-06-20T22:59:41.953916"
-    },
-    "42310780": {
-      "title": "Multimodal phenotypic clustering predicts cardiac outcomes in Fabry disease.",
-      "reported_at": "2026-06-21T23:03:08.504637"
-    },
-    "42320793": {
-      "title": "A three-year randomized, double-blind, placebo-controlled study of lanreotide in stage 2/3 autosomal dominant polycystic kidney disease.",
-      "reported_at": "2026-06-21T23:03:08.504637"
-    },
-    "42299027": {
-      "title": "Primary prevention of chronic kidney disease in type 2 diabetes mellitus with sodium-glucose cotransporter 2 inhibitors.",
-      "reported_at": "2026-06-22T23:14:37.687388"
-    },
-    "42298444": {
-      "title": "A pilot study of Galectin-3 targeting in chronic kidney fibrosis and kidney function decline.",
-      "reported_at": "2026-06-22T23:14:37.687388"
-    },
-    "42314074": {
-      "title": "Klotho suppresses cyst growth in ADPKD through the regulation of ferroptosis and reversing DNA methylation.",
-      "reported_at": "2026-06-22T23:14:37.687388"
-    },
-    "42337700": {
-      "title": "Empagliflozin in ADPKD with suspected IgA nephropathy: antiproteinuric response without adverse events.",
-      "reported_at": "2026-06-24T23:00:32.265424"
-    },
-    "42340364": {
-      "title": "Prevalence of anti-rituximab antibodies in autoimmune forms of glomerulonephritis and podocytopathies.",
-      "reported_at": "2026-06-24T23:00:32.265424"
-    },
-    "42337455": {
-      "title": "IgA nephropathy shortly follwed by seroconversion of positive anti-GBM antibodies and rapid progressive glomerulonephritis in a Chinese boy: coincidental overlap or pathogenic link?",
-      "reported_at": "2026-06-24T23:00:32.265424"
-    },
-    "42316052": {
-      "title": "Timing of renal-replacement therapy in patients with acute kidney injury and sepsis: a systematic review and meta-analysis.",
-      "reported_at": "2026-06-25T23:09:59.110338"
-    },
-    "42335946": {
-      "title": "Risk of CKD in biopsy-proven metabolic dysfunction-associated steatotic liver disease.",
-      "reported_at": "2026-06-25T23:09:59.110338"
-    },
     "42345116": {
       "title": "Blood Pressure Variability and Outcomes Across Antihypertensive Regimens.",
       "reported_at": "2026-06-27T22:56:27.251072"
@@ -571,6 +523,10 @@
     "43164506": {
       "title": "TRIM21 promotes Intracellular IgA1 degradation and may protect against glomerular injury in IgA nephropathy.",
       "reported_at": "2026-12-16T09:40:26.261158"
+    },
+    "42911181": {
+      "title": "Atacicept in IgA Nephropathy - Phase 3 Trial Final Efficacy Analysis.",
+      "reported_at": "2026-12-23T01:53:25.355886"
     }
   }
 }
