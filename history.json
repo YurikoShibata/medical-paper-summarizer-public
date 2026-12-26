@@ -1,9 +1,5 @@
 {
   "reported_pmids": {
-    "42345116": {
-      "title": "Blood Pressure Variability and Outcomes Across Antihypertensive Regimens.",
-      "reported_at": "2026-06-27T22:56:27.251072"
-    },
     "42360710": {
       "title": "Systolic blood pressure and albuminuria reduction mediate cardiovascular benefits of finerenone in T2 diabetes and CKD.",
       "reported_at": "2026-06-29T22:48:33.064863"
@@ -531,6 +527,14 @@
     "43222448": {
       "title": "Clinical Utility of Tissue Gene Expression Diagnosis in Kidney Transplants.",
       "reported_at": "2026-12-24T02:05:13.123283"
+    },
+    "43237248": {
+      "title": "Efficacy and Safety of HRS-5965 in Patients with Primary IgAN: Multicenter, Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Phase 2 Trial.",
+      "reported_at": "2026-12-26T01:56:37.465546"
+    },
+    "41207308": {
+      "title": "Amylin and the renin-angiotensin system: risk or opportunity in amylin-based therapy?",
+      "reported_at": "2026-12-26T01:56:37.465546"
     }
   }
 }
