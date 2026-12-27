@@ -1,9 +1,5 @@
 {
   "reported_pmids": {
-    "42360710": {
-      "title": "Systolic blood pressure and albuminuria reduction mediate cardiovascular benefits of finerenone in T2 diabetes and CKD.",
-      "reported_at": "2026-06-29T22:48:33.064863"
-    },
     "41400194": {
       "title": "Tonsillectomy and immunosuppression improve outcomes in Caucasians with high-risk IgA nephropathy.",
       "reported_at": "2026-07-01T23:05:10.392252"
@@ -535,6 +531,10 @@
     "41207308": {
       "title": "Amylin and the renin-angiotensin system: risk or opportunity in amylin-based therapy?",
       "reported_at": "2026-12-26T01:56:37.465546"
+    },
+    "43237257": {
+      "title": "Proteinuria, Genotype, and Kidney Outcomes in Alport Syndrome.",
+      "reported_at": "2026-12-27T01:07:09.121172"
     }
   }
 }
