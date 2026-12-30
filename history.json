@@ -1,29 +1,5 @@
 {
   "reported_pmids": {
-    "41400194": {
-      "title": "Tonsillectomy and immunosuppression improve outcomes in Caucasians with high-risk IgA nephropathy.",
-      "reported_at": "2026-07-01T23:05:10.392252"
-    },
-    "41369913": {
-      "title": "FcαRI-mediated neutrophil activation contributed to the pathogenesis of adult IgA vasculitis with nephritis.",
-      "reported_at": "2026-07-01T23:05:10.392252"
-    },
-    "41813856": {
-      "title": "'Missing' disease-causing variants in Alport syndrome.",
-      "reported_at": "2026-07-01T23:05:10.392252"
-    },
-    "42374228": {
-      "title": "Assessment of correlation between effluent fluid ionized calcium and post-filter ionized calcium in critically ill patients undergoing regional citrate anticoagulation in continuous renal replacement therapy (RCA-CRRT).",
-      "reported_at": "2026-07-02T22:58:37.214437"
-    },
-    "42374278": {
-      "title": "How pre-education affects patients choosing appropriate renal replacement treatment: a retrospective study.",
-      "reported_at": "2026-07-02T22:58:37.214437"
-    },
-    "42374291": {
-      "title": "Multiparametric functional MRI for detection of early renal allograft dysfunction after kidney transplantation: a systematic review and meta-analysis.",
-      "reported_at": "2026-07-02T22:58:37.214437"
-    },
     "42393373": {
       "title": "Polypill for heart failure with reduced ejection fraction: the POLY-HF randomized trial.",
       "reported_at": "2026-07-04T22:50:59.472760"
@@ -535,6 +511,10 @@
     "43237257": {
       "title": "Proteinuria, Genotype, and Kidney Outcomes in Alport Syndrome.",
       "reported_at": "2026-12-27T01:07:09.121172"
+    },
+    "42080834": {
+      "title": "Diffuse foot process effacement in IgA nephropathy: MCD-like versus non-MCD-like phenotypes and response to corticosteroid-based immunosuppression.",
+      "reported_at": "2026-12-30T02:20:39.183309"
     }
   }
 }
